@@ -1,0 +1,26 @@
+{
+  "version": 1,
+  "author": "jhenshou",
+  "editor": "wokwi",
+  "parts": [
+    { "type": "wokwi-arduino-uno", "id": "uno", "top": 77.4, "left": -19.8, "attrs": {} },
+    { "type": "wokwi-led", "id": "led1", "top": -32.4, "left": 80.6, "attrs": { "color": "red" } },
+    {
+      "type": "wokwi-resistor",
+      "id": "r1",
+      "top": 23.15,
+      "left": 9.6,
+      "attrs": { "value": "220" }
+    },
+    { "type": "wokwi-potentiometer", "id": "pot1", "top": -78.1, "left": 191.8, "attrs": {} }
+  ],
+  "connections": [
+    [ "led1:C", "r1:2", "green", [ "v0" ] ],
+    [ "r1:1", "uno:GND.1", "green", [ "v0", "h-19.2", "v19.2", "h124.8" ] ],
+    [ "led1:A", "uno:9", "green", [ "v19.2", "h38.4" ] ],
+    [ "pot1:GND", "uno:GND.1", "black", [ "v67.2", "h-9.6" ] ],
+    [ "pot1:VCC", "uno:5V", "red", [ "v57.6", "h37.6", "v249.6", "h-134.4" ] ],
+    [ "pot1:SIG", "uno:A0", "green", [ "v76.8", "h38", "v220.8", "h-86.4" ] ]
+  ],
+  "dependencies": {}
+}
