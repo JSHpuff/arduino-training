@@ -1,0 +1,27 @@
+{
+  "version": 1,
+  "author": "jhenshou",
+  "editor": "wokwi",
+  "parts": [
+    { "type": "wokwi-arduino-uno", "id": "uno", "top": 106.2, "left": -19.8, "attrs": {} },
+    { "type": "wokwi-led", "id": "led1", "top": -32.4, "left": 80.6, "attrs": { "color": "red" } },
+    {
+      "type": "wokwi-resistor",
+      "id": "r1",
+      "top": 52.8,
+      "left": 66.65,
+      "rotate": 90,
+      "attrs": { "value": "220" }
+    },
+    { "type": "wokwi-photoresistor-sensor", "id": "ldr1", "top": 358.4, "left": 20, "attrs": {} }
+  ],
+  "connections": [
+    [ "uno:GND.1", "r1:2", "black", [ "v-28.8", "h0.3" ] ],
+    [ "r1:1", "led1:C", "green", [ "h0" ] ],
+    [ "led1:A", "uno:13", "green", [ "v0" ] ],
+    [ "ldr1:VCC", "uno:5V", "red", [ "h28.8", "v-28.8", "h-86.4" ] ],
+    [ "ldr1:GND", "uno:GND.2", "black", [ "h38.4", "v-48.4", "h-76.8" ] ],
+    [ "ldr1:AO", "uno:A0", "green", [ "h48", "v-77.5", "h-48" ] ]
+  ],
+  "dependencies": {}
+}
