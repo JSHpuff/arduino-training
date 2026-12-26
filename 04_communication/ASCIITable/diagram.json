@@ -1,0 +1,8 @@
+{
+  "version": 1,
+  "author": "jhenshou",
+  "editor": "wokwi",
+  "parts": [ { "type": "wokwi-arduino-uno", "id": "uno", "top": 87, "left": 28.2, "attrs": {} } ],
+  "connections": [],
+  "dependencies": {}
+}
