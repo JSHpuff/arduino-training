@@ -1,0 +1,15 @@
+{
+  "version": 1,
+  "author": "jhenshou",
+  "editor": "wokwi",
+  "parts": [
+    { "type": "wokwi-arduino-uno", "id": "uno", "top": 125.4, "left": -10.2, "attrs": {} },
+    { "type": "wokwi-potentiometer", "id": "pot1", "top": -10.9, "left": 105.4, "attrs": {} }
+  ],
+  "connections": [
+    [ "pot1:GND", "uno:GND.1", "black", [ "v48", "h-38.4" ] ],
+    [ "pot1:VCC", "uno:5V", "red", [ "v48", "h124", "v240", "h19.2" ] ],
+    [ "pot1:SIG", "uno:A0", "green", [ "v28.8", "h143.6", "v249.6", "h-96" ] ]
+  ],
+  "dependencies": {}
+}
