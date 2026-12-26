@@ -1,4 +1,4 @@
-const uint8_t LED = 13;
+const uint8_t LED = 9;
 const int32_t SENSOR = A0;
 
 int32_t val = 0;
