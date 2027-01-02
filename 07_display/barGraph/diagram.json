@@ -1,0 +1,43 @@
+{
+  "version": 1,
+  "author": "jhenshou",
+  "editor": "wokwi",
+  "parts": [
+    { "type": "wokwi-arduino-uno", "id": "uno", "top": 0, "left": 0, "attrs": {} },
+    {
+      "type": "wokwi-led-bar-graph",
+      "id": "bar1",
+      "top": -120.2,
+      "left": 101,
+      "rotate": 90,
+      "attrs": { "color": "lime" }
+    },
+    { "type": "wokwi-potentiometer", "id": "pot1", "top": -130, "left": -40, "attrs": {} }
+  ],
+  "connections": [
+    [ "pot1:GND", "uno:GND.1", "black", [ "v40", "h110" ] ],
+    [ "pot1:VCC", "uno:5V", "red", [ "v20", "h-40", "v340", "h170" ] ],
+    [ "pot1:SIG", "uno:A0", "green", [ "v30", "h-30", "v320", "h190" ] ],
+    [ "bar1:A1", "uno:2", "green", [ "v30", "h90" ] ],
+    [ "bar1:A2", "uno:3", "green", [ "v35", "h80" ] ],
+    [ "bar1:A3", "uno:4", "green", [ "v40", "h70" ] ],
+    [ "bar1:A4", "uno:5", "green", [ "v45", "h60" ] ],
+    [ "bar1:A5", "uno:6", "green", [ "v50", "h50" ] ],
+    [ "bar1:A6", "uno:7", "green", [ "v55", "h40" ] ],
+    [ "bar1:A7", "uno:8", "green", [ "v60", "h30" ] ],
+    [ "bar1:A8", "uno:9", "green", [ "v65", "h20" ] ],
+    [ "bar1:A9", "uno:10", "green", [ "v70", "h10" ] ],
+    [ "bar1:A10", "uno:11", "green", [ "v75", "h0" ] ],
+    [ "bar1:C1", "uno:GND.1", "black", [ "v-15", "h-50" ] ],
+    [ "bar1:C2", "bar1:C1", "black", [ "v0" ] ],
+    [ "bar1:C3", "bar1:C2", "black", [ "v0" ] ],
+    [ "bar1:C4", "bar1:C3", "black", [ "v0" ] ],
+    [ "bar1:C5", "bar1:C4", "black", [ "v0" ] ],
+    [ "bar1:C6", "bar1:C5", "black", [ "v0" ] ],
+    [ "bar1:C7", "bar1:C6", "black", [ "v0" ] ],
+    [ "bar1:C8", "bar1:C7", "black", [ "v0" ] ],
+    [ "bar1:C9", "bar1:C8", "black", [ "v0" ] ],
+    [ "bar1:C10", "bar1:C9", "black", [ "v0" ] ]
+  ],
+  "dependencies": {}
+}
