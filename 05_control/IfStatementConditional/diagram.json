@@ -1,0 +1,30 @@
+{
+  "version": 1,
+  "author": "jhenshou",
+  "editor": "wokwi",
+  "parts": [
+    { "type": "wokwi-arduino-uno", "id": "uno", "top": 0, "left": 0, "attrs": {} },
+    { "type": "wokwi-led", "id": "led1", "top": -138, "left": 42.2, "attrs": { "color": "red" } },
+    {
+      "type": "wokwi-resistor",
+      "id": "r1",
+      "top": -62.4,
+      "left": 28.25,
+      "rotate": 90,
+      "attrs": { "value": "220" }
+    },
+    { "type": "wokwi-potentiometer", "id": "pot1", "top": -130, "left": 180, "attrs": {} }
+  ],
+  "connections": [
+    [ "uno:GND.1", "r1:2", "black", [ "v0" ] ],
+    [ "r1:1", "led1:C", "green", [ "h0", "v-9.6" ] ],
+    [ "led1:A", "uno:13", "green", [ "v67.2", "h57.6" ] ],
+    [ "pot1:GND", "uno:GND.1", "black", [ "v40", "h-110" ] ],
+    [ "pot1:VCC", "uno:5V", "red", [ "v20", "h-220", "v340", "h170" ] ],
+    [ "pot1:SIG", "uno:A0", "green", [ "v30", "h-210", "v320", "h190" ] ]
+  ],
+  "serialMonitor": {
+    "display": "always"
+  },
+  "dependencies": {}
+}
