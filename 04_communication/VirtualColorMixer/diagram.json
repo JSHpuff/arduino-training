@@ -1,0 +1,26 @@
+{
+  "version": 1,
+  "author": "jhenshou",
+  "editor": "wokwi",
+  "parts": [
+    { "type": "wokwi-arduino-uno", "id": "uno", "top": 0, "left": 0, "attrs": {} },
+    { "type": "wokwi-potentiometer", "id": "potR", "top": -130, "left": 0, "attrs": {} },
+    { "type": "wokwi-potentiometer", "id": "potG", "top": -130, "left": 100, "attrs": {} },
+    { "type": "wokwi-potentiometer", "id": "potB", "top": -130, "left": 200, "attrs": {} }
+  ],
+  "connections": [
+    [ "potR:GND", "uno:GND.1", "black", [ "v40", "h70" ] ],
+    [ "potG:GND", "uno:GND.1", "black", [ "v40", "h-30" ] ],
+    [ "potB:GND", "uno:GND.1", "black", [ "v40", "h-130" ] ],
+    [ "potR:VCC", "uno:5V", "red", [ "v20", "h-40", "v340", "h170" ] ],
+    [ "potG:VCC", "uno:5V", "red", [ "v20", "h-140", "v340", "h170" ] ],
+    [ "potB:VCC", "uno:5V", "red", [ "v20", "h-240", "v340", "h170" ] ],
+    [ "potR:SIG", "uno:A0", "red", [ "v30", "h-30", "v320", "h190" ] ],
+    [ "potG:SIG", "uno:A1", "green", [ "v30", "h-130", "v310", "h200" ] ],
+    [ "potB:SIG", "uno:A2", "blue", [ "v30", "h-230", "v300", "h210" ] ]
+  ],
+  "serialMonitor": {
+    "display": "always"
+  },
+  "dependencies": {}
+}
