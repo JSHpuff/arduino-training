@@ -19,6 +19,7 @@
 * `03_analog/`：對應官方 `03.Analog` 範例，包含 `AnalogInOutSerial`、`AnalogInput`、`AnalogWriteMega`、`Calibration`、`Fading`、`Smoothing`
 * `04_communication/`：對應官方 `04.Communication` 範例，包含 `ASCIITable`、`Dimmer`、`Graph`、`Midi`、`MultiSerial`、`PhysicalPixel`、`ReadASCIIString`、`SerialCallResponse`、`SerialCallResponseASCII`、`SerialEvent`、`SerialPassthrough`、`VirtualColorMixer`
 * `05_control/`：對應官方 `05.Control` 範例，包含 `Arrays`、`ForLoopIteration`、`IfStatementConditional`、`switchCase`、`switchCase2`、`WhileStatementConditional`
+* `06_sensors/`：對應官方 `06.Sensors` 範例，包含 `Ping`
 * `custom_exercises/`：自訂軟硬體整合練習，包含可變電阻 RGB 調光、光敏電阻智慧夜燈、HC-SR04 超音波測距、無源蜂鳴器旋律播放、八鍵電子琴與 NTC 熱敏電阻溫度量測
 
 ## 單一練習包含內容
